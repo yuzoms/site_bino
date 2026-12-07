@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cormorant Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+
+}
+
+.menu-lista-nav {
+    width: 100%;
+    min-height: 72px;
+    box-sizing: border-box;
+    padding: 0 48px;
+    background: #15181d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    font-family: "Averia Serif Libre", serif;
+}
+
+.nav-logo img {
+    display: block;
+    height: 52px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 36px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #e8e8e8;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #c9a85c;
+}
+
+.nav-contato {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.nav-contato span {
+    color: #9ba1a8;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.nav-contato strong {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nav-contato strong:hover {
+    color: #ee710a;
+    cursor: pointer;
+
+    @media (max-width: 900px) {
+        .menu-lista-nav {
+            flex-wrap: wrap;
+            padding: 16px 24px;
+            gap: 16px;
+        }
+
+        .nav-links {
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+    }
+
+    .menu-lista1:hover {
+        color: #ee710a;
+        cursor: pointer;
